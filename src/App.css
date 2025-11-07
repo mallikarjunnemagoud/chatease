@@ -1,0 +1,115 @@
+.container {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: #fff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0; /* Prevents header from shrinking */
+}
+
+.welcomeText {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.chatWindow {
+  flex-grow: 1; /* This makes the chat window fill the space */
+  padding: 20px;
+  overflow-y: auto; /* This makes the chat window scrollable */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Base style for all messages */
+.message {
+  padding: 10px 15px;
+  max-width: 70%;
+  word-wrap: break-word; /* Ensures long messages wrap */
+}
+
+.message-sent {
+  align-self: flex-end; /* Pushes sent messages to the right */
+  background-color: #007bff;
+  color: white;
+  border-radius: 18px 18px 4px 18px; /* Rounded corners */
+}
+
+.message-received {
+  align-self: flex-start; /* Pushes received messages to the left */
+  background-color: #ffffff;
+  color: #333;
+  border: 1px solid #eee;
+  border-radius: 18px 18px 18px 4px; /* Rounded corners */
+}
+
+.inputForm {
+  display: flex;
+  padding: 20px;
+  border-top: 1px solid #ddd;
+  background-color: #fff;
+  flex-shrink: 0; /* Prevents form from shrinking */
+}
+
+.inputField {
+  flex-grow: 1;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.inputField:focus {
+  border-color: #007bff;
+}
+
+.sendButton {
+  margin-left: 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sendButton:hover {
+  background-color: #0056b3;
+}
+
+.loadingScreen {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* --- ADD THESE STYLES TO THE BOTTOM OF src/App.css --- */
+
+.sendButton:disabled {
+  background-color: #94c1f0; /* Lighter blue */
+  cursor: not-allowed;
+}
+
+.inputField:disabled {
+  background-color: #f6f6f6;
+  cursor: not-allowed;
+}
